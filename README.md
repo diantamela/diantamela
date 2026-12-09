@@ -132,12 +132,12 @@ Pelaporan harian & perbaikan darurat teknisi, foto sebelum–sesudah, monitoring
 
 <div align="center">
 
-![Statistik GitHub](https://github-readme-stats.vercel.app/api?username=diantamela&show_icons=true&hide_border=true&bg_color=FFF8F0&title_color=E75480&text_color=2B2118&icon_color=FFC93C)
-![Bahasa teratas](https://github-readme-stats.vercel.app/api/top-langs/?username=diantamela&layout=compact&hide_border=true&bg_color=FFF8F0&title_color=E75480&text_color=2B2118)
+![Kontribusi setahun terakhir](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=diantamela&theme=default&bg_color=FFF8F0&title_color=E75480&text_color=2B2118&border_color=F9C6D8&icon_color=E75480&chart_color=E75480&animation=rise)
+
+![Bahasa paling sering dipakai](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=diantamela&theme=default&bg_color=FFF8F0&title_color=E75480&text_color=2B2118&border_color=F9C6D8&icon_color=E75480&chart_color=E75480&animation=rise)
+![Bahasa per repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diantamela&theme=default&bg_color=FFF8F0&title_color=E75480&text_color=2B2118&border_color=F9C6D8&icon_color=E75480&chart_color=E75480&animation=rise)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=diantamela&hide_border=true&background=FFF8F0&ring=E75480&fire=FFC93C&currStreakLabel=E75480&sideLabels=2B2118&dates=7A1F2B)
-
-![Grafik aktivitas](https://github-readme-activity-graph.vercel.app/graph?username=diantamela&bg_color=FFF8F0&color=2B2118&line=E75480&point=FFC93C&area=true&area_color=F9C6D8&hide_border=true)
 
 </div>
 
