@@ -1,48 +1,64 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6c1&height=200&section=header&text=Hi,%20I'm%20Diantamela%20✨&fontSize=40&fontColor=5c2a38&animation=fadeIn" alt="Header Banner" />
-</p>
+<div align="center">
 
-<p align="center">
-  ☕ 💻 🤎 ⚡ 📦
-</p>
+![Syafrilla Diantamela, S.Kom](banner-pixel.png)
 
----
+⭐ ⭐ ⭐
 
-### 🎮 PLAY ARCADE GAMES ON MY PROFILE!
-> 🤎 **[🕹️ Klik Di Sini Untuk Bermain Pacman & Snake Online](https://diantamela.github.io/diantamela/)**
+**Lulusan Sistem Informasi · Analis Sistem & Pengembang Solusi Digital**
 
----
+Saya menganalisis proses bisnis lalu mengubahnya jadi sistem yang rapi —
+mulai dari ERP Odoo, aplikasi web, sampai pengelolaan data dan administrasi.
 
-### 🐍 GITHUB CONTRIBUTION SNAKE ANIMATION
-<p align="center">
-  <img src="https://raw.githubusercontent.com/diantamela/diantamela/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</p>
+[![Portofolio](https://img.shields.io/badge/Portofolio-diantamela--porto.vercel.app-E75480?style=for-the-badge&logo=vercel&logoColor=white)](https://diantamela-porto.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Syafrilla_Diantamela-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syafrilla-diantamela)
+[![Email](https://img.shields.io/badge/Email-tameladian@gmail.com-FFC93C?style=for-the-badge&logo=gmail&logoColor=2B2118)](mailto:tameladian@gmail.com)
+
+</div>
 
 ---
 
-### ☕ TECH STACK & TOOLS
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,react,nextjs,postgres,docker,figma,git,github,vscode&theme=dark" alt="Tech Stack" />
-</p>
+## 🎮 LEVEL 01 — TENTANG
+
+- 🎓 S1 Sistem Informasi, UIN Imam Bonjol Padang (2022–2026)
+- 🧩 Fokus: analisis proses bisnis, implementasi ERP Odoo 18, aplikasi web multi-role, tata kelola data & administrasi
+- 📍 Padang, Sumatera Barat
+- 🌱 Terbuka untuk peluang full-time, kontrak, maupun kolaborasi proyek sistem informasi
+
+## ⭐ LEVEL 02 — PROYEK UNGGULAN
+
+| Proyek | Ringkasan | Teknologi |
+|---|---|---|
+| **Implementasi ERP Odoo 18** | Integrasi Purchases, Inventory, Manufacturing + modul kustom borongan & penggajian, divalidasi lewat UAT bersama perusahaan | Odoo 18 · Python · PostgreSQL |
+| **Sistem Pelaporan SATGAS PPK** | Aplikasi web pelaporan multi-role (Pelapor, Satgas, Rektor) dengan isolasi hak akses | Next.js · TypeScript · Prisma |
+| **Pelaporan Harian PT PLN ULP Belanti** | Laporan harian & perbaikan darurat teknisi dengan foto sebelum–sesudah | PHP · MySQL · Figma |
+| **Pencatatan Keuangan Usaha Keluarga** | Otomatisasi penjualan, stok, dan arus kas berbasis spreadsheet | Google Sheets · Apps Script |
+
+Detail lengkap tiap proyek ada di [portofolio saya](https://diantamela-porto.vercel.app/).
+
+## 🕹️ LEVEL 03 — TOOLS
+
+<div align="center">
+
+![Tools](https://skillicons.dev/icons?i=odoo,python,postgres,mysql,php,nextjs,ts,tailwind,prisma,git,github,figma&theme=light)
+
+![Tools](https://skillicons.dev/icons?i=html,css,js,vscode,notion&theme=light)
+
+</div>
+
+## 🐍 LEVEL 04 — KONTRIBUSI
+
+<div align="center">
+
+![Snake kontribusi](https://raw.githubusercontent.com/diantamela/diantamela/output/github-contribution-grid-snake.svg)
+
+🎮 [Main Pacman & Snake di profil saya](https://diantamela.github.io/)
+
+</div>
 
 ---
 
-### 📊 GITHUB METRICS & STATS
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=diantamela&theme=dark&hide_border=true" alt="Streak Stats" />
-</p>
+<div align="center">
 
----
+⭐ *Klik bintang di repo yang kamu suka — terima kasih sudah mampir!* ⭐
 
-### 💌 CONNECT WITH ME
-<p align="center">
-  <a href="https://linkedin.com/in/diantamela" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-E0A96D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:diantamela@example.com">
-    <img src="https://img.shields.io/badge/Email-FF70A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://instagram.com/diantamela" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+</div>
